@@ -31,7 +31,14 @@ The number of checkpoints reached is displayed in the top-right corner of the wi
 ## Health
 
 Health is represented by the length of the Convoy (i.e. 5 pixels = 5 health). The Convoy spawns with 3 health.
-Checkpoints will increase the Convoy's health by 1. U-boats will decrease the Convoy's health by 1.
+Checkpoints will increase the Convoy's health by 1, while U-boats will decrease the Convoy's health by 1.
+If the health reaches 0, the game ends and you have been defeated.
+
+
+## Teleportation
+
+Colliding with the edge of the map will teleport the Convoy to the other side.
+
 
 ## Miscellaneous
 
