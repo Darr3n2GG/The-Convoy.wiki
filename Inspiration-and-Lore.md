@@ -1,4 +1,4 @@
-# Inspiration and Lore for The Convoy
+# Inspiration and Lore of The Convoy
 
 ## Inspiration
 
