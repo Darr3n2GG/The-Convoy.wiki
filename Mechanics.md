@@ -45,6 +45,7 @@ Colliding with the edge of the map will teleport the Convoy to the other side.
 ### Settings
 
 Throttle the speed by pressing the comma (",") key for decreasing and the period/fullstop (".") key for increasing. The speed increases/decreases in increments of 10.
+The speed is displayed in the bottom-right corner of the window.
 
 ### Close
 
