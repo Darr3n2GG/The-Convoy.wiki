@@ -19,22 +19,20 @@
 | s / down arrow   |  Move Down |
 
 
+### Size
+
+The Convoy spawns with a size of 3. Checkpoints will increase the Convoy's size by 1.
+
+
 ## U-boats
 
 U-boats only appear and disappear from the map every 3 seconds, they will still cause damage when invisible.
-U-boats may spawn on the Convoy, but would not inflict damage.
+U-boats may spawn on the Convoy, but would not inflict damage then.
 
 
 ## Checkpoints
 
 The number of checkpoints reached is displayed in the top-right corner of the window.
-
-
-## Health
-
-Health is represented by the length of the Convoy (i.e. 5 pixels = 5 health). The Convoy spawns with 3 health.
-Checkpoints will increase the Convoy's health by 1, while U-boats will decrease the Convoy's health by 1.
-If the health reaches 0, the game ends and you have been defeated.
 
 
 ## Teleportation
