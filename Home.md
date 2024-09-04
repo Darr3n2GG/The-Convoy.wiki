@@ -1,10 +1,10 @@
 # Welcome to the Convoy's wiki!
 
-## by The Triple Entente
+## by _The Triple Entente_
 
-- _Soon Yu Chien_
-- _Lim Naphatsakorn Sen_
-- _Siew Kae Ren_
+- [_Soon Yu Chien_](https://github.com/Darr3n2GG)
+- [_Lim Naphatsakorn Sen_](https://github.com/cyberredcoat)
+- [_Siew Kae Ren_](https://github.com/Bryan-CoderS)
 
 
 ## Content
