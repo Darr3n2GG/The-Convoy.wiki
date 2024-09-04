@@ -12,7 +12,7 @@ Convoy is a pure Python game which is based on Snake. The player plays as the co
 - [_Siew Kae Ren_](https://github.com/Bryan-CoderS)
 
 
-## Read the [inspiration and lore](https://github.com/Darr3n2GG/The-Convoy/wiki/Mechanics).
+## Read the [inspiration and lore](https://github.com/Darr3n2GG/The-Convoy/wiki/Inspiration-and-Lore).
 
 
 ## Read the [mechanics](https://github.com/Darr3n2GG/The-Convoy/wiki/Mechanics).
