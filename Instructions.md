@@ -9,6 +9,8 @@
 
 ## The Convoy (Player)
 
+### Controls
+
 | Keys | Role        |
 |------|-------------|
 | a / left arrow    | Move Left   |
