@@ -1,4 +1,4 @@
-# Mechanics
+# Instructions
 
 | Colour | Name        |
 |------|-------------|
