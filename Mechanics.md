@@ -1,0 +1,45 @@
+# Complete Mechanics
+
+| Colour | Name        |
+|------|-------------|
+| 🟩 Green    | The Convoy   |
+| ⬜️ White    | Checkpoint  |
+| 🟥 Red   | U-boat  |
+
+
+## The Convoy (Player)
+
+| Keys | Role        |
+|------|-------------|
+| a / left arrow    | Move Left   |
+| d / right arrow    | Move Right  |
+| w / up arrow   | Move Up  |
+| s / down arrow   |  Move Down |
+
+
+## U-boats
+
+U-boats only appear on the map for 2 seconds every 5 seconds, they will still cause damage when invisible.
+U-boats may spawn on the Convoy, but would not inflict damage.
+
+
+## Checkpoints
+
+The number of checkpoints reached is displayed in the top-right corner of the window.
+
+
+## Health
+
+Health is represented by the length of the Convoy (i.e. 5 pixels = 5 health). The Convoy spawns with 3 health.
+Checkpoints will increase the Convoy's health by 1. U-boats will decrease the Convoy's health by 1.
+
+## Miscellaneous
+
+### Settings
+
+Throttle the speed by pressing the comma (",") key for decreasing and the period/fullstop (".") key for increasing. The speed increases/decreases in increments of 10.
+
+### Close
+
+Pressing the escape key closes the game.
+
