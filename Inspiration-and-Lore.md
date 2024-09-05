@@ -2,7 +2,7 @@
 
 ## Inspiration
 
-The Convoy was based on the classic game, Snake, but this time, themed navally. The naval section of The Convoy was inspired by the Battle of the Atlantic of WWII, specifically the attack on [Convoy ON 92](https://en.wikipedia.org/wiki/Convoy_ON_92), which also has [a heavy metal song about it](https://www.youtube.com/watch?v=GaUCBheWCMA).
+The Convoy is based on the classic game, Snake, but this time, themed navally. The naval section of The Convoy was inspired by the Battle of the Atlantic of WWII, specifically the attack on [Convoy ON 92](https://en.wikipedia.org/wiki/Convoy_ON_92), which also has [a heavy metal song about it](https://www.youtube.com/watch?v=GaUCBheWCMA).
 
 ![Officers on the bridge of a destroyer, escorting a large convoy of ships keep a sharp look out for attacking enemy submarines during the Battle of the Atlantic. October 1941](https://upload.wikimedia.org/wikipedia/commons/a/af/Officers_on_the_bridge.jpg)
 
