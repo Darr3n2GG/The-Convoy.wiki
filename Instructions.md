@@ -27,7 +27,6 @@ The Convoy spawns with a size of 3. Checkpoints will increase the Convoy's size 
 ## U-boats
 
 U-boats only appear and disappear from the map every 3 seconds, they will still cause damage when invisible.
-U-boats may spawn on the Convoy, but would not inflict damage then.
 
 
 ## Checkpoints
