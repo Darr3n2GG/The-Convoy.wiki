@@ -34,17 +34,19 @@ U-boats only appear and disappear from the map every 3 seconds, they will still 
 The number of checkpoints reached is displayed in the top-right corner of the window.
 
 
-## Teleportation
 
-Colliding with the edge of the map will teleport the Convoy to the other side.
 
 
 ## Miscellaneous
 
-### Settings
+### Speed
 
 Throttle the speed by pressing the comma (",") key for decreasing and the period/fullstop (".") key for increasing. The speed increases/decreases in increments of 10.
 The speed is displayed in the bottom-right corner of the window.
+
+### Teleportation
+
+Teleportation is disabled by default but can be enabled by uncommenting code in the file.
 
 ### Close
 
