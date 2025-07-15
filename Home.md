@@ -8,7 +8,7 @@ Convoy is a pure Python game which is based on Snake. The player plays as the co
 ## By _The Triple Entente_
 
 - [_Darr3n2GG_](https://github.com/Darr3n2GG)
-- [_Cyberredcoat_](https://github.com/cyberredcoat)
+- [_cyb3rgeorge_](https://github.com/cyb3rgeorge)
 - [_Bryan-CoderS_](https://github.com/Bryan-CoderS)
 
 
